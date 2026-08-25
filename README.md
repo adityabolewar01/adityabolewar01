@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aditya Bolewar
 
-### 🎓 3rd Year Computer Science Engineering Student | 🐍 Python | 📊 Data Science | 🤖 AI
+### 🎓 3rd Year Computer Science Engineering Student | 🐍 Python | 📊 Data Science | -🤖 AI
 
 I'm a **3rd-year Computer Science Engineering student** interested in **Data Science, Artificial Intelligence, and software development**.
 
