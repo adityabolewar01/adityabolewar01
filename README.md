@@ -1,86 +1,129 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Aditya Bolewar
+# 👋 Hey, I'm Aditya Bolewar!
 
-### 💻 Computer Science Engineering Student | Python Developer | Data Science Enthusiast
+### 💻 Computer Science Engineering Student | Developer | Tech Enthusiast
 
-Building projects • Learning technologies • Exploring AI
+**Turning ideas into projects and learning something new every day.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/adityabolewar01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-bolewar-11799143a)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/adityabolewar01)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-bolewar-11799143a)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
 - 🎓 3rd Year Computer Science Engineering Student
 - 🐍 Interested in Python Programming
-- 📊 Exploring Data Science and Data Analytics
-- 🤖 Interested in Artificial Intelligence
-- 💡 Learning by building real-world projects
-- 🌱 Always curious to learn something new
+- 📊 Passionate about Data Science and Data Analytics
+- 🤖 Exploring Artificial Intelligence
+- 💡 Love building projects and solving problems
+- 🌱 Always learning and improving my technical skills
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
+
+**Programming Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Web Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Data Science & Tools**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Student Performance Analytics
+Analyzing student marks, calculating performance metrics and creating visualizations using Python, Pandas and Matplotlib.
+
+### 📈 Sales Data Analysis
+Exploring sales data to discover revenue trends, top-selling products and business insights.
+
+### 🤖 AI Resume Analyzer
+An AI-based project focused on analyzing resumes.
+
+### 🌐 Restaurant Website
+Building an attractive and responsive restaurant website using HTML, CSS and JavaScript.
+
+---
+
+## 🌱 Currently Learning
+
+- 📊 Data Science & Data Analytics
+- 🤖 Artificial Intelligence & Machine Learning
+- 🌐 Frontend Web Development
+- 🐍 Advanced Python Programming
+- 💻 Real-world Software Development
+
+---
+
+## 🎯 Areas of Interest
+
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Web Development
+- Problem Solving
+- Software Engineering
+
+---
+
+## 🏆 Activities & Community
+
+- 👨‍💻 Active member of the ACM Student Chapter
+- 🎨 Interested in organizing and designing technical events
+- 🚀 Participating in technical workshops and learning activities
+- 🤝 Enjoy collaborating with students and developers
+
+---
+
+## 🤝 Let's Collaborate!
+
+I'm always excited to:
+- Work on interesting development projects
+- Explore new technologies
+- Collaborate on open-source projects
+- Learn from other developers
+- Turn creative ideas into reality
+
+If you have an interesting project idea, let's connect!
+
+---
+
+## 📫 Connect With Me
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya_Bolewar-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-bolewar-11799143a)
+
+[![GitHub](https://img.shields.io/badge/GitHub-adityabolewar01-black?style=for-the-badge&logo=github)](https://github.com/adityabolewar01)
 
 </div>
 
 ---
 
-## 📂 My Projects
-
-| Project | Description |
-|---|---|
-| 📊 Student Performance Analytics | Student marks analysis using Python |
-| 📈 Sales Data Analysis | Sales insights and visualization |
-| 🤖 AI Resume Analyzer | AI-based resume analysis |
-| 🌐 Restaurant Website | Frontend web development project |
-
----
-
-## 📊 GitHub Statistics
-
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adityabolewar01&show_icons=true&theme=tokyonight)
+### ✨ "Code. Create. Innovate. Repeat."
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adityabolewar01&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=adityabolewar01&theme=tokyonight)
-
-</div>
-
----
-
-## 🎯 Current Goals
-
-- Building more Python projects
-- Improving web development skills
-- Exploring Machine Learning and AI
-- Contributing to open-source projects
-
----
-
-<div align="center">
-
-### 💬 "Learning today, building tomorrow."
-
-⭐ Thanks for visiting my profile!
+**Thanks for visiting my profile! 👋**
 
 </div>
